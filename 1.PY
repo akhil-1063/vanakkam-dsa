@@ -8,3 +8,6 @@ class Solution:
         
         
         return -1
+
+    """ the time complexity of this solution is O(n)
+    """
